@@ -76,6 +76,12 @@ Currently developing deeper expertise in Java, Spring Boot, DSA, backend archite
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=sripadraj187&show_icons=true&hide_border=true&bg_color=0d1726&title_color=22d3ee&icon_color=a3e635&text_color=cbd5e1" alt="GitHub statistics" />
 <img height="165" src="https://streak-stats.demolab.com?user=sripadraj187&hide_border=true&background=0D1726&ring=22D3EE&fire=A3E635&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub streak statistics" />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sripadraj187/sripadraj187/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sripadraj187/sripadraj187/output/github-snake.svg" />
+  <img width="100%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/sripadraj187/sripadraj187/output/github-snake.svg" />
+</picture>
+
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sripadraj187&bg_color=0d1726&color=94a3b8&line=22d3ee&point=a3e635&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
