@@ -6,7 +6,6 @@
 
 [![MIT Manipal](https://img.shields.io/badge/MIT%20Manipal-CSE%20%28FinTech%29-172a40?style=for-the-badge&labelColor=0d1726)](https://www.manipal.edu/mit.html)
 ![Focus](https://img.shields.io/badge/Focus-Software%20%2B%20Finance%20%2B%20AI-0891b2?style=for-the-badge&labelColor=0d1726)
-![Open to internships](https://img.shields.io/badge/Open%20to-Internships-65a30d?style=for-the-badge&labelColor=0d1726)
 
 </div>
 
@@ -28,7 +27,7 @@ raj = {
 - 🔭 Exploring **reliable payment systems**, transaction ledgers, idempotency and reconciliation.
 - 🧠 Deepening my foundations in **AI/ML, data analytics and software engineering**.
 - 🏆 Smart India Hackathon — selected for nationals.
-- 🤝 Open to learning, collaboration and SWE, FinTech and data science internships.
+- 🤝 Open to learning and collaboration.
 
 ## 02 / Selected builds
 
