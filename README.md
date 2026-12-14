@@ -82,7 +82,6 @@ Currently developing deeper expertise in Java, Spring Boot, DSA, backend archite
   <img width="100%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/sripadraj187/sripadraj187/output/github-snake.svg" />
 </picture>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sripadraj187&bg_color=0d1726&color=94a3b8&line=22d3ee&point=a3e635&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
